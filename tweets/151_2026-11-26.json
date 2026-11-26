@@ -1,0 +1,522 @@
+{
+  "episode": 151,
+  "date": "2026-11-26",
+  "collected_at": "2026-11-26T23:32:49.619Z",
+  "audio_start_time_jst": "2026-11-26T23:02:01+09:00",
+  "audio_start_note": "X スペース 1brBzAgbNMALgp の開始時刻 (yt-dlp release_timestamp)。null の場合はツイート集中の開始 -10分 で自動推定。",
+  "tweet_count": 32,
+  "tweets": [
+    {
+      "id": "2125942347162869801",
+      "url": "https://x.com/YusukeNakanish3/status/2125942347162869801",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T13:18:48.000Z",
+      "text": "#Vizトーク 今日は23時からやります！\n#SalesforceWorldTour の振り返りなどできればと思います。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 4,
+        "likes": 6
+      }
+    },
+    {
+      "id": "2125954391375262060",
+      "url": "https://x.com/YusukeNakanish3/status/2125954391375262060",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T14:06:39.000Z",
+      "text": "#Vizトーク \nSalesforceと Microsoft、「Copilotforce」を発表　Salesforceの顧客コンテキストと営業ワークフローをMicrosoft Copilotに提供 \nhttps://\nsalesforce.com/jp/news/storie\ns/copilotforce-announcement/?utm_source=X&utm_medium=organic_social&utm_campaign=us_cbaw&utm_content=newsroom-ctt\n… \n@salesforce\nより",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125955561053470970",
+      "url": "https://x.com/YusukeNakanish3/status/2125955561053470970",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T14:11:18.000Z",
+      "text": "#Vizトーク \nClaude認定資格4冠 合格体験記（2026年11月）｜Hideaki Yamamoto / Chasoso \n@_Chasoso",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 6
+      }
+    },
+    {
+      "id": "2125955658927505663",
+      "url": "https://x.com/_Chasoso/status/2125955658927505663",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:11:42.000Z",
+      "text": "#Vizトーク\nAnthropicのClaude認定の話。\n受験資格のある方には割とおすすめです。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125955847260180481",
+      "url": "https://x.com/YusukeNakanish3/status/2125955847260180481",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T14:12:26.000Z",
+      "text": "#Vizトーク #JTUG総会 の懇親会参加は今日11/26 23:59までです！",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125955857779503563",
+      "url": "https://x.com/yoshi_datavizjp/status/2125955857779503563",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:12:29.000Z",
+      "text": "https://\nx.com/_Chasoso/statu\ns/2117636722574164189?a=AjAr0YTM3ui8gDcqFp0&s=20\n…\nClaude資格＆学習がおすすめな話\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125956104127729887",
+      "url": "https://x.com/_Chasoso/status/2125956104127729887",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:13:28.000Z",
+      "text": "#Vizトーク\n#JTUG総会2026、お待ちしています！",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125956631381037428",
+      "url": "https://x.com/_Chasoso/status/2125956631381037428",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:15:33.000Z",
+      "text": "#Vizトーク\n今年の目標は「積読0冊」\n残り59冊。非常にマズい。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125957104645390699",
+      "url": "https://x.com/yoshi_datavizjp/status/2125957104645390699",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:17:26.000Z",
+      "text": "今年のSWTTのSalesforce+のページ\n\nhttps://\nsalesforce.com/plus/experienc\ne/salesforce_world_tour_tokyo_winter_2026/series/best_of_salesforce_world_tour_tokyo_winter_2026\n…\n\n#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2125957334774251636",
+      "url": "https://x.com/_Chasoso/status/2125957334774251636",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:18:21.000Z",
+      "text": "#Vizトーク\n#SalesforceWorldTour の基調講演",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2125957399949549804",
+      "url": "https://x.com/YusukeNakanish3/status/2125957399949549804",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T14:18:37.000Z",
+      "text": "#Vizトーク #SalesforceWorldTour の配信も色々あがってます。\n\nhttps://\nsalesforce.com/plus/experienc\ne/salesforce_world_tour_tokyo_winter_2026\n…",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2125958505442295914",
+      "url": "https://x.com/yoshi_datavizjp/status/2125958505442295914",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:23:00.000Z",
+      "text": "このセッションが一番好きでした。\n\n“AIを導入した企業”と“AIでROIを生み出す企業”は何が違う？～AIキャズムを超えて経営成果を生み出すロードマップを、ジェフリー・ムーアと辿る45分～\n\nhttps://\nsalesforce.com/plus/experienc\ne/salesforce_world_tour_tokyo_winter_2026/series/best_of_salesforce_world_tour_tokyo_winter_2026/episode/episode-s1e10\n…\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125960386734432442",
+      "url": "https://x.com/yoshi_datavizjp/status/2125960386734432442",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:30:29.000Z",
+      "text": "基調講演の開始12分ぐらいの、このスライドも好きでした。この辺りはガートナーの話とも被りますが、変えることなくそのままAIの価値を引き出そうとしても限界ありますよね。\n#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125960503428288891",
+      "url": "https://x.com/_Chasoso/status/2125960503428288891",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:30:57.000Z",
+      "text": "#Vizトーク\n珍しくJapanのVisionaryがそろい踏みしたセッション",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125960963040088293",
+      "url": "https://x.com/_Chasoso/status/2125960963040088293",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:32:46.000Z",
+      "text": "#Vizトーク\n登壇資料はこちら",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125961185812255059",
+      "url": "https://x.com/YusukeNakanish3/status/2125961185812255059",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T14:33:39.000Z",
+      "text": "#Vizトーク #SalesforceWorldTour \n@yoshi_datavizjp\n \n@_Chasoso\n との登壇資料は以下からご覧ください！",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 7
+      }
+    },
+    {
+      "id": "2125961593121014020",
+      "url": "https://x.com/_Chasoso/status/2125961593121014020",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T14:35:16.000Z",
+      "text": "#Vizトーク\n#SalesforceWorldTour の途中で、Tableau StudioがGAになりましたね\nセッションの合間でインストール&セットアップしてました",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2125961987104637102",
+      "url": "https://x.com/yoshi_datavizjp/status/2125961987104637102",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:36:50.000Z",
+      "text": "SWTTの基調講演が始まる前の動画が好きでした\n\nhttps://\nyoutube.com/watch?v=8V6eSz\nXSbcY\n…\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125964389677449680",
+      "url": "https://x.com/yoshi_datavizjp/status/2125964389677449680",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:46:23.000Z",
+      "text": "https://\nyoshitakaarakawa.github.io/wow-challenge-\ncreator/outputs/2026-11-25-converging-sankey/guide/starter-walkthrough-ja.html\n…\n今週のWOWは、ステップバイステップの解説が付いてます。AI製。\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2125964655592141074",
+      "url": "https://x.com/YusukeNakanish3/status/2125964655592141074",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T14:47:27.000Z",
+      "text": "#Vizトーク 手順書としては十分なレベルで再現できますね～",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2125966007760249090",
+      "url": "https://x.com/yoshi_datavizjp/status/2125966007760249090",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:52:49.000Z",
+      "text": "Tableau StudioはHeadlessでも使える＝AIにStudioに使わせることが出来るので、AIと一緒に対話的に学習しながらTableauを画面操作しながら・させながら学べる世界があることに気付く...\n\nhttps://\nhelp.tableau.com/current/api/st\nudio-dev-guide/en-us/use-tableau-studio-headless.html\n…\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2125966665498386701",
+      "url": "https://x.com/yoshi_datavizjp/status/2125966665498386701",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T14:55:26.000Z",
+      "text": "Tableau Studioで実現する圧倒的アクティブラーニング...!\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2125968340149817708",
+      "url": "https://x.com/yoshi_datavizjp/status/2125968340149817708",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T15:02:05.000Z",
+      "text": "会社ではAIDDワークショップみたいな、プロセスを伝え広める活動は活発ですね。スキルではなく組織で再現可能なプロセスやハーネスに関する教育的な話で言えば。\n\nhttps://\ntechblog.lycorp.co.jp/ja/20260715a\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2125969934148833361",
+      "url": "https://x.com/yoshi_datavizjp/status/2125969934148833361",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T15:08:25.000Z",
+      "text": "Tableau StudioはSkillsも配れるので、教育設計も上手く作れば出来そうな予感？\n\nhttps://\nhelp.tableau.com/current/api/st\nudio-dev-guide/en-us/customize-tableau-agent.html\n…\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2125970998910730335",
+      "url": "https://x.com/YusukeNakanish3/status/2125970998910730335",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T15:12:39.000Z",
+      "text": "#Vizトーク Tableau Studioを誰に配るべきかに道筋が見えた気がします。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125972640833904801",
+      "url": "https://x.com/_Chasoso/status/2125972640833904801",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T15:19:10.000Z",
+      "text": "#Vizトーク\n\"http://127.0.0.1\" に繋ぐのか。なるほど。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125974237437726970",
+      "url": "https://x.com/YusukeNakanish3/status/2125974237437726970",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T15:25:31.000Z",
+      "text": "#Vizトーク \n\nhttps://\njtug.jp/tableau-event-\ninformation/\n…",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125974617554911515",
+      "url": "https://x.com/yoshi_datavizjp/status/2125974617554911515",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-11-26T15:27:02.000Z",
+      "text": "Tableau StudioをHeadlessに使う話は、割と真面目に全Creatorユーザーに試して欲しい...これは我々が求めていたものだと思います。\n #Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125974800514666843",
+      "url": "https://x.com/_Chasoso/status/2125974800514666843",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T15:27:45.000Z",
+      "text": "#Vizトーク\n投票は11/30まで！",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2125974955150168101",
+      "url": "https://x.com/YusukeNakanish3/status/2125974955150168101",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T15:28:22.000Z",
+      "text": "#Vizトーク\n #TableauCommunityStar の投票は11/30までです！\n1部門だけでもOKですのでお気軽に投票お願いします！\n\n#Datafam #Tableau",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 4
+      }
+    },
+    {
+      "id": "2125975188718375278",
+      "url": "https://x.com/_Chasoso/status/2125975188718375278",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-11-26T15:29:18.000Z",
+      "text": "は来週です。もう来週!?",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2125983348300677424",
+      "url": "https://x.com/YusukeNakanish3/status/2125983348300677424",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-11-26T16:01:43.000Z",
+      "text": "#Vizトーク ちなみに映画はボトムズを見に行ってました。\n試験も受かったしTableau Studioのいいユースケースも見つかりそうでいい一日でした。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    }
+  ]
+}
