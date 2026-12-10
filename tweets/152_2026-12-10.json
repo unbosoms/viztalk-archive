@@ -1,0 +1,602 @@
+{
+  "episode": 152,
+  "date": "2026-12-10",
+  "collected_at": "2026-12-10T21:18:33.423Z",
+  "audio_start_time_jst": "2026-12-10T22:36:56+09:00",
+  "audio_start_note": "X スペース 1XynPOXdQlOaym の開始時刻 (yt-dlp release_timestamp)。null の場合はツイート集中の開始 -10分 で自動推定。",
+  "tweet_count": 37,
+  "tweets": [
+    {
+      "id": "2130962089384759337",
+      "url": "https://x.com/YusukeNakanish3/status/2130962089384759337",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T09:45:28.000Z",
+      "text": "#Vizトーク 今日も22:30ごろからやります！\n先日の #JTUG総会 などなど語ります。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 5,
+        "likes": 9
+      }
+    },
+    {
+      "id": "2131023142059655547",
+      "url": "https://x.com/YusukeNakanish3/status/2131023142059655547",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T13:48:04.000Z",
+      "text": "#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 5
+      }
+    },
+    {
+      "id": "2131023239669502026",
+      "url": "https://x.com/yoshi_datavizjp/status/2131023239669502026",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-12-10T13:48:27.000Z",
+      "text": "#Vizトーク \n人間の大事な仕事として、前に出たり場を作って動きやムーヴメントを作ることの重要性があるんじゃないか話。\nつまり #JTUG総会 おつかれさまでした。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131023667551437201",
+      "url": "https://x.com/_Chasoso/status/2131023667551437201",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T13:50:09.000Z",
+      "text": "#Vizトーク\nリアルイベントっていいよね",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131023839769637368",
+      "url": "https://x.com/antipop1/status/2131023839769637368",
+      "author_name": "komatsu1",
+      "author_handle": "antipop1",
+      "posted_at": "2026-12-10T13:50:50.000Z",
+      "text": "#Vizトーク\n今年のJTUG総会は、「私も、何かせねば！」と思う瞬間が多かったのではと、個人的には感じます。せねば。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131024915793141998",
+      "url": "https://x.com/YusukeNakanish3/status/2131024915793141998",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T13:55:07.000Z",
+      "text": "#Vizトーク 情熱がある・ありそうな人をどう見つけて自然に盛り上げるかが大事ですね。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131025695480635898",
+      "url": "https://x.com/YusukeNakanish3/status/2131025695480635898",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T13:58:13.000Z",
+      "text": "#Vizトーク #JTUG総会 での松井さんの講演資料。めちゃくちゃよかったです。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 4
+      }
+    },
+    {
+      "id": "2131026387163288020",
+      "url": "https://x.com/yoshi_datavizjp/status/2131026387163288020",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-12-10T14:00:57.000Z",
+      "text": "#Vizトーク\n\nhttps://\nnote.com/geeorgey/n/nd7\n48767bc67d\n…\n資料を拝見しました。以下が好きです。\n\nそんなときに強いのはコミュニティに顔を出すような人\n多分そうなんじゃないかな。\n自分も発信し、色んな人の声に耳を傾け、オモシロイと思ったら自分もやってみるのだ。きっとそうやって道がひらけていくのだと思う",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131026496005538149",
+      "url": "https://x.com/_Chasoso/status/2131026496005538149",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T14:01:23.000Z",
+      "text": "#Vizトーク\nGeorgeさんの当日資料(?)はこちら",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2131026983966646643",
+      "url": "https://x.com/YusukeNakanish3/status/2131026983966646643",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:03:20.000Z",
+      "text": "#Vizトーク \n@onigiriworks1\n さんのオープニングもよかった。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131029403664863565",
+      "url": "https://x.com/YusukeNakanish3/status/2131029403664863565",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:12:57.000Z",
+      "text": "#Vizトーク StudioとExtensions APIは非常にアツい。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 3,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131029655956357205",
+      "url": "https://x.com/_Chasoso/status/2131029655956357205",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T14:13:57.000Z",
+      "text": "#Vizトーク\nIron Vizの予選始まってます\nData Appsは選考対象外",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131029740454867384",
+      "url": "https://x.com/YusukeNakanish3/status/2131029740454867384",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:14:17.000Z",
+      "text": "#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131030064217436348",
+      "url": "https://x.com/YusukeNakanish3/status/2131030064217436348",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:15:34.000Z",
+      "text": "#Vizトーク ハンズオン用拡張も。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131030461073994113",
+      "url": "https://x.com/YusukeNakanish3/status/2131030461073994113",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:17:09.000Z",
+      "text": "#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131031192728457420",
+      "url": "https://x.com/_Chasoso/status/2131031192728457420",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T14:20:03.000Z",
+      "text": "#Vizトーク\n2026.3.1で登場したワークスペース拡張機能についてはこちら",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 2,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131032058088890587",
+      "url": "https://x.com/YusukeNakanish3/status/2131032058088890587",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:23:29.000Z",
+      "text": "#Vizトーク エージェントペイントも共存できますね。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131032467440316450",
+      "url": "https://x.com/YusukeNakanish3/status/2131032467440316450",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:25:07.000Z",
+      "text": "#Vizトーク 触ってみたい方はこちらに置いてます。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 2,
+        "likes": 5
+      }
+    },
+    {
+      "id": "2131034433499333001",
+      "url": "https://x.com/yoshi_datavizjp/status/2131034433499333001",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-12-10T14:32:56.000Z",
+      "text": "#Vizトーク ワークスペース拡張機能が思ったよりヤバい（語彙力）かもしれない",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131034843165425711",
+      "url": "https://x.com/yoshi_datavizjp/status/2131034843165425711",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-12-10T14:34:33.000Z",
+      "text": "#vizトーク オープンデータバトル！",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131035921197982113",
+      "url": "https://x.com/YusukeNakanish3/status/2131035921197982113",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:38:51.000Z",
+      "text": "#Vizトーク #SalesforceWorldTour\nこちら、満足度：4.86/5 （なんと全シアターセッション1位でした📷）参加者；119名（超満員）\nとのことで本当にありがとうございます！",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 5
+      }
+    },
+    {
+      "id": "2131036998144241851",
+      "url": "https://x.com/YusukeNakanish3/status/2131036998144241851",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:43:07.000Z",
+      "text": "#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 4
+      }
+    },
+    {
+      "id": "2131037963039715429",
+      "url": "https://x.com/yoshi_datavizjp/status/2131037963039715429",
+      "author_name": "Yoshitaka Arakawa",
+      "author_handle": "yoshi_datavizjp",
+      "posted_at": "2026-12-10T14:46:57.000Z",
+      "text": "#Vizトーク JTUG総会を振り返るために大量のハッシュタグを追いかける",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131038443530817669",
+      "url": "https://x.com/_Chasoso/status/2131038443530817669",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T14:48:52.000Z",
+      "text": "#Vizトーク\n#VizTS 準決勝1問目 私がつくりました",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 2,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131038986244432285",
+      "url": "https://x.com/YusukeNakanish3/status/2131038986244432285",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:51:01.000Z",
+      "text": "#Vizトーク \n@O_Syringa_Z\n さんと傾向線がシブいという話をしてた記憶。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2131039982177624453",
+      "url": "https://x.com/_Chasoso/status/2131039982177624453",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T14:54:59.000Z",
+      "text": "#Vizトーク \n#VizTS 準決勝2問目 \n@ishiaki_tab\n 作",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 1,
+        "reposts": 3,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131040759747104810",
+      "url": "https://x.com/YusukeNakanish3/status/2131040759747104810",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T14:58:04.000Z",
+      "text": "#Vizトーク タブったポイント①のピルサイズが \n@ishiaki_tab\n さんの温情を感じる、とおつうさんと話してた記憶。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131041191936590040",
+      "url": "https://x.com/antipop1/status/2131041191936590040",
+      "author_name": "komatsu1",
+      "author_handle": "antipop1",
+      "posted_at": "2026-12-10T14:59:47.000Z",
+      "text": "#Vizトーク \nこの問題、ひづさんが下のグラフ作るときに、真っ先にバンプチャート（線グラフ）を作りにいって、それがこの形になった瞬間が気持ちよかったですねー",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131041559374340280",
+      "url": "https://x.com/_Chasoso/status/2131041559374340280",
+      "author_name": "Hideaki Yamamoto / Chasoso",
+      "author_handle": "_Chasoso",
+      "posted_at": "2026-12-10T15:01:15.000Z",
+      "text": "#Vizトーク \n#VizTS 決勝 \n@tesshin_tableau\n 作",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131042607610700223",
+      "url": "https://x.com/YusukeNakanish3/status/2131042607610700223",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:05:25.000Z",
+      "text": "#Vizトーク 時代は0シート。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131044111168012517",
+      "url": "https://x.com/missa_iii_/status/2131044111168012517",
+      "author_name": "missa",
+      "author_handle": "missa_iii_",
+      "posted_at": "2026-12-10T15:11:23.000Z",
+      "text": "カジュアルvizつくりまshow、第4回からずっとリアタイしてる大ファンは私です…\n#Vizトーク",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131044155170431272",
+      "url": "https://x.com/YusukeNakanish3/status/2131044155170431272",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:11:34.000Z",
+      "text": "#Vizトーク のアーカイブサイトを \n@unbosoms\n さんが作ってくれました！過去のスペースをキーワードやタグで検索して視聴できます！すごい。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131044192654942333",
+      "url": "https://x.com/YusukeNakanish3/status/2131044192654942333",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:11:43.000Z",
+      "text": "#Vizトーク 来週のイベントはこちら。\n\nhttps://\njtug.jp/tableau-event-\ninformation/\n…",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131045244972175846",
+      "url": "https://x.com/YusukeNakanish3/status/2131045244972175846",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:15:53.000Z",
+      "text": "#Vizトーク 12/19土 には Golden Analyticsのイベントもあります！オンラインです。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 2
+      }
+    },
+    {
+      "id": "2131045928723472409",
+      "url": "https://x.com/YusukeNakanish3/status/2131045928723472409",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:18:36.000Z",
+      "text": "#Vizトーク \n3社が語る、AI利活用を見据えたデータ基盤の整備と運用 \nhttps://\nlevtechlab.connpass.com/event/411574/ #data_LTLAB",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      }
+    },
+    {
+      "id": "2131047127799464040",
+      "url": "https://x.com/YusukeNakanish3/status/2131047127799464040",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:23:22.000Z",
+      "text": "#Vizトーク 2027年の #IronViz 予選始まりました！\nテーマは「Time」、1/19 午前5時〆切です。",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": true,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2131047930740310293",
+      "url": "https://x.com/YusukeNakanish3/status/2131047930740310293",
+      "author_name": "Yusuke Nakanishi",
+      "author_handle": "YusukeNakanish3",
+      "posted_at": "2026-12-10T15:26:34.000Z",
+      "text": "#Vizトーク SlackのTableauコミュニティにも #IronViz 挑戦者向けのチャンネルあります。\ntemp-iron-viz-2027-qualifiers\n\nhttps://\ntableau-datafam.slack.com/archives/C0CQP\n44KVSN\n…",
+      "is_reply": false,
+      "reply_to_handle": null,
+      "has_media": false,
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      }
+    }
+  ]
+}
