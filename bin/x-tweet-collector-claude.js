@@ -9,43 +9,40 @@
      Claude in Chrome では computer の screenshot を撮るとタブが前面に出る。 */
 await (async () => {
     await new Promise(r => setTimeout(r, 5000));
-    const parseNum = s => {
-        if (!s) return 0;
-        s = s.replace(/,/g, "").trim();
-        if (s.endsWith("K")) return Math.round(parseFloat(s) * 1000);
-        if (s.endsWith("M")) return Math.round(parseFloat(s) * 1e6);
-        return parseInt(s, 10) || 0;
+    /* 1 件の投稿を読む (2026-12 に X が data-testid を廃止した後の画面構造用)。引用された投稿 (入れ子の article) は null。
+       画面に日時が出ないため、投稿 ID に含まれる作成時刻から posted_at を求める。 */
+    const parseTweet = art => {
+        if (art.parentElement.closest("article")) return null;
+        const own = sel => [...art.querySelectorAll(sel)].find(e => e.closest("article") === art);
+        const m = own('a[id$="-time"]')?.getAttribute("href").match(/^\/([^/]+)\/status\/(\d+)/);
+        if (!m) return null;
+        const count = action => {
+            const label = own('[data-engagement-action="' + action + '"] button')?.getAttribute("aria-label") || "";
+            return parseInt(label.replace(/,/g, "").match(/\d+/)?.[0] || "0", 10);
+        };
+        const sec = Math.floor((Number(BigInt(m[2]) >> 22n) + 1288834974657) / 1000);
+        const replyTo = own('[id$="-reply"] a[href^="/"]')?.getAttribute("href").slice(1) || null;
+        return {
+            id: m[2],
+            url: "https://x.com/" + m[1] + "/status/" + m[2],
+            author_name: own('[id$="-author"] [dir="auto"]')?.textContent.trim() || m[1],
+            author_handle: m[1],
+            posted_at: new Date(sec * 1000).toISOString(),
+            text: (own('[id$="-text"]')?.innerText || "").trim(),
+            is_reply: !!replyTo,
+            reply_to_handle: replyTo,
+            has_media: !!art.querySelector('[data-engagement-action="media"], video'),
+            metrics: { replies: count("reply"), reposts: count("retweet"), likes: count("like") },
+        };
     };
     const store = JSON.parse(sessionStorage.getItem("__vt_collect") || "{}");
     store[KEY] = store[KEY] || {};
     const S = store[KEY];
     const before = Object.keys(S).length;
     const extract = () => {
-        for (const art of document.querySelectorAll('article[data-testid="tweet"]')) {
-            try {
-                const linkEl = art.querySelector('a[href*="/status/"]');
-                if (!linkEl) continue;
-                const m = linkEl.getAttribute("href").match(/^\/([^/]+)\/status\/(\d+)/);
-                if (!m) continue;
-                const nameEl = art.querySelector('[data-testid="User-Name"] a span');
-                const replyingTo = art.querySelector('[data-testid="reply-to-status-name-container"] a')?.getAttribute("href");
-                S[m[2]] = {
-                    id: m[2],
-                    url: linkEl.href,
-                    author_name: nameEl ? nameEl.textContent.trim() : m[1],
-                    author_handle: m[1],
-                    posted_at: art.querySelector("time")?.getAttribute("datetime") || null,
-                    text: (art.querySelector('[data-testid="tweetText"]')?.innerText || "").trim(),
-                    is_reply: !!replyingTo,
-                    reply_to_handle: replyingTo ? replyingTo.replace(/^[/]/, "") : null,
-                    has_media: !!art.querySelector('[data-testid="tweetPhoto"], [data-testid="videoPlayer"], [aria-label*="Embedded"]'),
-                    metrics: {
-                        replies: parseNum(art.querySelector('[data-testid="reply"]')?.textContent || "0"),
-                        reposts: parseNum(art.querySelector('[data-testid="retweet"], [data-testid="unretweet"]')?.textContent || "0"),
-                        likes: parseNum(art.querySelector('[data-testid="like"], [data-testid="unlike"]')?.textContent || "0"),
-                    },
-                };
-            } catch (e) {}
+        for (const art of document.querySelectorAll("article")) {
+            const t = parseTweet(art);
+            if (t) S[t.id] = t;
         }
         sessionStorage.setItem("__vt_collect", JSON.stringify(store));
     };
@@ -63,7 +60,7 @@ await (async () => {
     extract();
     return JSON.stringify({
         key: KEY, before, after: Object.keys(S).length,
-        on_page: document.querySelectorAll('article[data-testid="tweet"]').length,
+        on_page: document.querySelectorAll("article").length,
         visibility: document.visibilityState, log: log.join(","),
     });
 })();
