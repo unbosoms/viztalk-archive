@@ -1,10 +1,11 @@
 /* Claude in Chrome の javascript_tool で実行する: スペースのページからタイトルと登壇者を読む。
-   前提: https://x.com/i/spaces/<ID> を開いた直後 (X は /peek のダイアログ role="dialog" に出す)。
+   前提: https://x.com/i/spaces/<ID> を開いた直後 (X は /peek のダイアログ role="dialog" か #layers に出す)。
    戻り値: {title, status, speakers_csv} — speakers_csv は space_list.csv の「スピーカー」列の書式。
    表示されるのは終了時点の登壇者なので、途中で抜けた人は載らないことがある。 */
 await (async () => {
     await new Promise(r => setTimeout(r, 7000));
-    const layer = [...document.querySelectorAll('[role="dialog"]')].find(d => d.innerText.includes("ホスト"));
+    /* X の画面構造によって role="dialog" が空のことがあるので、その場合は #layers から読む */
+    const layer = [...document.querySelectorAll('[role="dialog"], #layers')].find(d => d.innerText.includes("ホスト"));
     const lines = (layer ? layer.innerText : "").split("\n").map(s => s.trim()).filter(Boolean);
     const roles = ["ホスト", "共同ホスト", "スピーカー"];
     const groups = [];

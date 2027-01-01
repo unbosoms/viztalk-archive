@@ -28,7 +28,10 @@ await (async () => {
     let last = 0, same = 0;
     for (let i = 0; i < 60; i++) {
         for (const a of document.querySelectorAll("article")) {
-            const id = a.querySelector('a[id$="-time"]')?.getAttribute("href").match(/\/status\/(\d+)/)?.[1];
+            /* 投稿時刻のリンク。X の画面構造によって id が付かないことがあるので、href でも探す */
+            const link = a.querySelector('a[id$="-time"]') || [...a.querySelectorAll('a[href*="/status/"]')]
+                .find(e => /^\/[^/]+\/status\/\d+$/.test(e.getAttribute("href")));
+            const id = link?.getAttribute("href").match(/\/status\/(\d+)/)?.[1];
             if (!id || out.has(id) || a.parentElement.closest("article")) continue;
             const ids = findSpaces(a);
             if (!ids.length) continue;
